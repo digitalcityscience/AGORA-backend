@@ -47,7 +47,7 @@ services:
       - agora_network
   geoserver:
     # build: ./geoserver
-    image: agora-geoserver:2.27.6
+    image: agora-geoserver:2.27.7
     container_name: agora-geoserver-prod-container
     environment:
       - GEOSERVER_ADMIN_USER=${GEOSERVER_ADMIN_USER}
