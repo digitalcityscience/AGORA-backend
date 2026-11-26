@@ -255,7 +255,8 @@ async def proxy_generic(
     transport = httpx.AsyncHTTPTransport(limits=limits)
     
     async with httpx.AsyncClient(transport=transport) as client:
-        url = f"{GEOSERVER_BASE_URL}/{path}"
+        clean_path = path.lstrip("/")
+        url = f"{GEOSERVER_BASE_URL}/{clean_path}"
         
         # Forward all query parameters from the original request
         params = dict(request.query_params)
