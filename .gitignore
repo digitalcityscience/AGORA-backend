@@ -90,3 +90,10 @@ geoserver_backup/*
 
 geoserver_agora/*.zip
 geoserver_agora/*.zip.1
+
+*.env
+
+
+database/
+geoserver3/
+geoserver_settings/

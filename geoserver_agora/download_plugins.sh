@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # USAGE: ./download_plugins.sh GEOSERVER_VERSION PLUGINS
-# EXAMPLE: ./download_plugins.sh "2.27.6" "mbstyle vectortiles"
+# EXAMPLE: ./download_plugins.sh "2.27.7" "mbstyle vectortiles"
 GEOSERVER_VERSION=${1:?GeoServer version is required}
 PLUGINS=${2:?At least one plugin is required}
 
